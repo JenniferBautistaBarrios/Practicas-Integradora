@@ -137,3 +137,10 @@ body.focus .slot.on .card{transform:translateX(-50%) scale(1.05)}
 .av.ico svg{width:62%;height:62%;fill:rgba(255,255,255,.96)}
 .card[data-go]{cursor:pointer}.card.pend .who b{color:var(--tx);font-weight:600}
 .card[data-go]:hover{border-color:var(--wine)}
+
+/* frase y aprendizajes */
+.qt{margin:0 0 8px;font:italic 600 13.5px/1.35 Fraunces,serif;color:var(--wine);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.qt.big{font-size:17px;display:block;padding:12px 16px;border-radius:18px;background:linear-gradient(135deg,rgba(251,123,176,.16),rgba(192,38,211,.08));margin:6px 0 10px}
+.la{list-style:none;margin:0;padding:0}.la li{position:relative;padding:3px 0 3px 24px;font-size:14.5px}.la li:before{content:"✦";position:absolute;left:2px;color:var(--acc);font-size:12px;top:5px}
+.acts a{display:inline-block;background:rgba(255,255,255,.9);border:1px solid var(--acc-d);color:var(--wine);border-radius:99px;padding:8px 16px;font:600 12px "DM Sans";text-decoration:none;transition:.25s var(--ease)}.acts a:hover{background:var(--grad);border-color:transparent;color:#fff;box-shadow:var(--sh)}
+@media(max-height:700px){.qt{display:none}}

@@ -6,8 +6,8 @@ window.NEXT={
   "id": "230317",
   "group": "9°A",
   "career": "Ingeniería en Desarrollo de Software Multiplataforma · UTXJ",
-  "goal": "",
-  "goalDate": ""
+  "goal": "Para cuando termine el próximo cuatrimestre, quiero tener publicado en GitHub mi primer proyecto de Machine Learning hecho por mí con Python y Scikit-Learn: desde elegir el problema y conseguir los datos hasta entrenar, evaluar y documentar el modelo.",
+  "goalDate": "Próximo cuatrimestre"
  },
  "EVENTS": [
   {
@@ -20,7 +20,7 @@ window.NEXT={
    "place": "Virtual",
    "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
    "who": "Dr. Víctor Giovanni Morales Trujillo",
-   "photo": ""
+   "photo": "victor"
   },
   {
    "id": "m02",
@@ -32,7 +32,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "Innovación digital con IA responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
    "who": "Dra. Yenny Villuendas-Rey",
-   "photo": ""
+   "photo": "villuendas",
+   "att": 1,
+   "c": "Esta charla me hizo ver que una IA puede fallar aunque el código esté bien, porque muchas veces el problema está en los datos con los que aprendió. Si ciertos grupos casi no aparecen en esos datos, el sistema los trata peor sin que nadie lo haya querido. Antes pensaba en la IA solo como algo que funciona o no funciona; ahora también me pregunto a quién beneficia y a quién deja fuera.",
+   "i": "- Los sesgos algorítmicos y de dónde vienen\n- La transparencia: poder explicar por qué un sistema decidió algo\n- La representación equitativa de las personas en los datos",
+   "g": "Cuando use un modelo o un dataset en mis proyectos, revisar primero de dónde vienen los datos y a quiénes representan, y dejarlo anotado en el README."
   },
   {
    "id": "m03",
@@ -44,7 +48,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
    "who": "Mtra. Erika Vilches González",
-   "photo": "erika"
+   "photo": "erika",
+   "att": 1,
+   "c": "Me quedo con la idea de que la IA no es una amenaza para quien sigue aprendiendo, sino una herramienta que cambia la forma de trabajar. Entendí mejor la diferencia entre un modelo que genera texto y un agente que encadena pasos y usa herramientas. Aun así, para aprovecharlos hay que saber lo suficiente para notar cuándo se equivocan.",
+   "i": "- Qué es un LLM y qué lo distingue de un agente\n- Delegar lo repetitivo y quedarme con las decisiones\n- Tener bases sólidas para revisar lo que produce la IA",
+   "g": "Probar un asistente o agente en un proyecto pequeño y comparar lo que genera con lo que yo habría escrito, para aprender dónde ayuda y dónde no."
   },
   {
    "id": "m04",
@@ -56,7 +64,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "Hackeando Mentes: La ingeniería social y su impacto en México",
    "who": "MGTI. Ricardo Luis Ignacio Sánchez",
-   "photo": ""
+   "photo": "ignacio",
+   "att": 1,
+   "c": "Lo que más me llamó la atención es que muchos ataques no rompen un sistema: convencen a una persona. Se apoyan en la prisa, el miedo o en aparentar ser alguien de confianza. Me hizo pensar en lo fácil que es hacer clic sin verificar, y en que la seguridad también es un hábito mío, no solo de los programas.",
+   "i": "- Phishing, llamadas y mensajes que suplantan a instituciones\n- Cómo se usan la urgencia y la autoridad para presionar\n- Verificar por otro canal y activar la verificación en dos pasos",
+   "g": "Activar la verificación en dos pasos en todas mis cuentas y desconfiar de cualquier mensaje que pida códigos o contraseñas, aunque parezca oficial."
   },
   {
    "id": "m05",
@@ -80,7 +92,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "IA en entornos de desarrollo reales",
    "who": "Ing. Irving Jahir Ramirez Flores",
-   "photo": ""
+   "photo": "ramirez",
+   "att": 1,
+   "c": "Vi la IA en el desarrollo como un acelerador, no como un reemplazo del criterio de quien programa. Puede ayudar con tareas repetitivas, pruebas o documentación, pero el código que genera se lee y se prueba como cualquier otro. Usarla bien también implica respetar las prácticas del equipo, como el control de versiones y las revisiones.",
+   "i": "- Asistentes de código en el trabajo diario\n- Revisar el código generado: errores y riesgos de seguridad\n- Integrarla con Git, revisiones y pruebas",
+   "g": "Usar un asistente de código en mis prácticas solo si entiendo cada parte que me propone, y escribir pruebas para lo que genere."
   },
   {
    "id": "m07",
@@ -92,7 +108,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
    "who": "Mtro. Alexander Agudelo Cardenas",
-   "photo": ""
+   "photo": "agudelo",
+   "att": 1,
+   "c": "Esta charla me abrió el panorama hacia la robótica: un robot puede combinar lo que se le dice con lo que ve y con lo que aprende al observar una demostración. Me pareció interesante que no haga falta programar cada movimiento, sino enseñarle con ejemplos. Aunque no es mi área principal, entendí cómo se conectan el lenguaje natural, la visión y el aprendizaje automático.",
+   "i": "- Arquitecturas multimodales (lenguaje, visión y sensores)\n- Aprendizaje por demostración\n- Navegación de robots móviles",
+   "g": "Investigar más sobre aprendizaje por demostración y ver si puedo aplicar una idea parecida en algún proyecto de aprendizaje automático."
   },
   {
    "id": "m08",
@@ -104,7 +124,11 @@ window.NEXT={
    "place": "Virtual",
    "title": "Análisis de datos para la toma de decisiones estratégicas",
    "who": "Dra. Lesly Katherin Herrera Riveros",
-   "photo": ""
+   "photo": "lesly",
+   "att": 1,
+   "c": "Reforcé la idea de que los datos solo sirven si responden una pregunta o ayudan a tomar una decisión concreta. Más que acumular números, importa saber qué se quiere decidir y cómo se van a interpretar los resultados. También me recordó que una gráfica sin contexto puede llevar a conclusiones equivocadas.",
+   "i": "- Partir de la decisión que se quiere tomar\n- Interpretar los resultados con contexto\n- Presentar los datos para que otros puedan decidir",
+   "g": "En mis próximos análisis de datos, escribir primero la pregunta que quiero responder y al final explicar qué decisión apoyaría el resultado."
   },
   {
    "id": "t01",
@@ -224,7 +248,11 @@ window.NEXT={
    "place": "Laboratorio 3",
    "title": "Error 500: tic, tac, $$",
    "who": "Ing. Noé Aguilar Farias",
-   "photo": ""
+   "photo": "noe",
+   "att": 1,
+   "c": "El taller me ayudó a entender que un error 500 es un problema del lado del servidor, y que cada minuto que una aplicación está caída puede tener un costo real. Lo importante no es solo que el sistema funcione, sino poder detectar rápido qué falló. Los registros y el manejo de excepciones son parte del diseño, no algo que se agrega al final.",
+   "i": "- Qué significa un error 500 y por qué no es culpa del usuario\n- Logs, monitoreo y manejo de excepciones\n- El costo de que un sistema esté caído",
+   "g": "Agregar registro de errores y manejo de excepciones en mis APIs, y revisar qué devuelven antes de entregarlas."
   },
   {
    "id": "t11",
@@ -248,7 +276,11 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
    "who": "Dr. Juan Carlos González Islas",
-   "photo": ""
+   "photo": "gonzalez",
+   "att": 1,
+   "c": "Nunca había pensado que la forma de caminar pudiera ser un dato útil. Con cámaras o sensores se registra el movimiento, y con IA se encuentran patrones que sirven para evaluar y apoyar una rehabilitación. Me pareció un ejemplo claro de tecnología con impacto directo en la salud, y de cómo los entornos virtuales pueden hacer más motivadores los ejercicios.",
+   "i": "- Captura de movimiento con cámaras y sensores\n- IA para detectar patrones en la marcha\n- Ambientes virtuales aplicados a la rehabilitación",
+   "g": "Buscar un caso de salud o bienestar donde pueda aplicar análisis de datos o un modelo sencillo, cuidando que el resultado sea un apoyo y no un diagnóstico."
   },
   {
    "id": "w02",
@@ -260,7 +292,7 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "Estado actual de la Inteligencia Artificial",
    "who": "Dr. Felix Agustín Castro Espinoza",
-   "photo": ""
+   "photo": "felix"
   },
   {
    "id": "w03",
@@ -272,7 +304,7 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
    "who": "Ing. Sergio Cruz Molina",
-   "photo": ""
+   "photo": "sergio"
   },
   {
    "id": "w04",
@@ -284,7 +316,7 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "Machine Learning: aplicaciones en la salud",
    "who": "Dra. Abril Valeria Uriarte Arcia",
-   "photo": ""
+   "photo": "abril"
   },
   {
    "id": "w05",
@@ -296,7 +328,7 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "La transición hacia el diagnóstico médico aumentado por IA",
    "who": "Dr. Antonio Alarcón Paredes",
-   "photo": ""
+   "photo": "antonio"
   },
   {
    "id": "w06",
@@ -308,7 +340,7 @@ window.NEXT={
    "place": "Centro Cultural Xicotepec",
    "title": "Descifrando el sueño: el impacto de la Inteligencia Artificial en la apnea obstructiva",
    "who": "Dr. Elías Jesús Ventura Molina",
-   "photo": ""
+   "photo": "elias"
   },
   {
    "id": "j01",
@@ -452,7 +484,11 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "Conferencia magistral del atleta Duilio Jared Carrillo González",
    "who": "Atleta Duilio Jared Carrillo González",
-   "photo": "duilio"
+   "photo": "duilio",
+   "att": 1,
+   "c": "Esta charla fue distinta a las técnicas y me dejó una idea sencilla: avanzar también incluye saber parar. La disciplina diaria pesa más que un día de mucha motivación, y descansar a tiempo ayuda a no quemarse. Lo puedo aplicar a la carrera, donde las entregas se acumulan.",
+   "i": "- La constancia diaria frente a la motivación de un solo día\n- Saber cuándo descansar\n- Aplicar la disciplina del deporte al estudio",
+   "g": "Organizar mis entregas con avance constante y tiempos de descanso, en lugar de dejar todo para el último momento."
   },
   {
    "id": "v04",
@@ -464,7 +500,7 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "¿IA-tu sabes?",
    "who": "L.S.C.A. Raúl Eduardo Gonzalez Argote",
-   "photo": ""
+   "photo": "raul"
   },
   {
    "id": "v05",
@@ -488,7 +524,7 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "¿De qué escuela vienes?",
    "who": "I.T.I.C. Rodolfo J. Cuevas Cabrera",
-   "photo": ""
+   "photo": "rodolfo"
   },
   {
    "id": "v07",
@@ -500,7 +536,7 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "Del código al dato: construyendo la tecnología del futuro",
    "who": "Ing. Uriel Arturo Leal Romero",
-   "photo": ""
+   "photo": "uriel"
   },
   {
    "id": "v08",
@@ -512,7 +548,7 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "Más allá del producto: personas, procesos e innovación",
    "who": "I.T.I.C. Edith Calva Pacheco",
-   "photo": ""
+   "photo": "edith"
   },
   {
    "id": "v09",
@@ -524,7 +560,11 @@ window.NEXT={
    "place": "Cancha techada",
    "title": "Ecosistemas digitales",
    "who": "M.B.A. Perla Salcedo Sánchez",
-   "photo": ""
+   "photo": "perla",
+   "att": 1,
+   "c": "Entendí que una aplicación casi nunca vive sola: forma parte de un ecosistema de plataformas, servicios y personas conectadas. Pensar así cambia cómo diseño, porque ya no basta con que mi proyecto funcione, también debe poder integrarse con otras herramientas.",
+   "i": "- Qué es un ecosistema digital\n- Integración entre plataformas y servicios\n- Pensar en el entorno de uso al diseñar una solución",
+   "g": "Al diseñar mis próximos proyectos, pensar desde el inicio con qué otros servicios o APIs se conectarán y documentar esas integraciones."
   },
   {
    "id": "v10",

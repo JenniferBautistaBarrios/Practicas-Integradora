@@ -1,17 +1,18 @@
 (()=>{'use strict';
-const N=window.NEXT,E=N.EVENTS,KEY='next26-jbb-230317-v1';
+const N=window.NEXT,E=N.EVENTS,KEY='next26-jbb-230317-v2';
 const DAYS={23:'Lun 23',24:'Mar 24',25:'Mié 25',26:'Jue 26',27:'Vie 27'};
 const DLONG={23:'Lunes 23 de noviembre',24:'Martes 24 de noviembre',25:'Miércoles 25 de noviembre',26:'Jueves 26 de noviembre',27:'Viernes 27 de noviembre'};
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const pad=n=>String(n).padStart(2,'0'),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const AP=window.APR;if(AP)E.forEach(ev=>{const t=AP.talks[ev.id];if(t){ev.q=t.q;ev.a=t.a;ev.att=1}const g=AP.cig&&AP.cig[ev.id];if(g)['c','i','g'].forEach(k=>{if(!ev[k])ev[k]=g[k]})});
 let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const FL=[['c','Mi conclusión personal','¿Qué aprendí o qué cambió en mi forma de pensar? Con mis propias palabras.'],['i','Puntos de interés','Ideas, herramientas o casos que me llamaron la atención'],['g','Mi meta personal','Qué voy a hacer con esto, de forma concreta']];
 const val=(ev,k)=>S[ev.id]&&k in S[ev.id]?S[ev.id][k]:(ev[k]||'');
 const att=ev=>!ev.x&&(S[ev.id]&&'att' in S[ev.id]?S[ev.id].att:!!ev.att);
 const pf=k=>S.profile&&k in S.profile?S.profile[k]:N.PROFILE[k];
-const done=ev=>att(ev)&&FL.every(([k])=>val(ev,k).trim().length>=20);
+const done=ev=>att(ev)&&(!!ev.a||FL.every(([k])=>val(ev,k).trim().length>=20));
 const nWords=ev=>FL.map(([k])=>val(ev,k)).join(' ').split(/\s+/).filter(Boolean).length;
 const mobile=()=>matchMedia('(max-width:767px)').matches;
 const hours=ev=>ev.t+(ev.e?' – '+ev.e:'');
@@ -47,7 +48,7 @@ function build(){
  L.forEach((ev,i)=>{h+=`<section class="slot ${i%2?'down':'up'}" data-i="${i}"><span class="dotn"></span>
  <div class="card ${ev.x?'pend':''}" ${ev.x?'':'role="button" tabindex="0"'} data-i="${i}" ${ev.x?'':`aria-label="Abrir ${esc(ev.title)}"`}><span class="glow"></span><span class="brk"></span>
  <div class="row mono"><span class="idx">[${pad(i+1)}]</span><span>${hours(ev)}</span><span class="badge t-${ev.kind}">${ev.kind}</span></div>
- <h3>${esc(ev.title)}</h3><div class="sp">${av(ev)}<p class="who">${esc(whoT(ev))}<br>${esc(loc(ev))}</p></div>
+ <h3>${esc(ev.title)}</h3>${ev.q?`<p class="qt">“${esc(ev.q)}”</p>`:''}<div class="sp">${av(ev)}<p class="who">${esc(whoT(ev))}<br>${esc(loc(ev))}</p></div>
  <div class="foot mono"><span class="pips"><i></i><i></i><i></i></span><span class="chip"></span></div></div></section>`});
  const upc=E.filter(e=>att(e)&&e.day>D&&e.day>TODAY&&!e.x).slice(0,3);
  upc.forEach((ev,k)=>{h+=`<section class="slot ${(L.length+k)%2?'down':'up'} pend"><span class="dotn"></span><div class="card pend" data-go="${ev.id}" role="button" tabindex="0" aria-label="Ir a ${esc(ev.title)}"><span class="brk"></span>
@@ -109,6 +110,7 @@ function show(i){
  <label class="chk"><input type="checkbox" id="att" ${on?'checked':''}> Asistí a esta actividad</label>
  ${ev.note&&on?`<p class="note">${esc(ev.note)}</p>`:''}
  ${on?FL.map(([k,l,h])=>`<div class="f"><label for="f${k}">${l}</label><small>${h}</small><textarea id="f${k}" data-k="${k}">${esc(val(ev,k))}</textarea></div>`).join(''):'<p class="note">Marca «Asistí a esta actividad» para escribir tu reflexión. Si hay talleres a la misma hora, elige solo el tuyo.</p>'}
+ ${on&&ev.a?`<div class="f"><label>Lo que aprendí</label><p class="qt big">“${esc(ev.q)}”</p><ul class="la">${ev.a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
  <div class="spec mono" id="spec"></div>
  <div class="pn"><button id="pv" class="mono">‹ Prev</button><button id="nx" class="mono">Next ›</button></div>`;
  panel.classList.add('open');panel.setAttribute('aria-hidden','false');document.body.classList.add('focus');
@@ -127,7 +129,7 @@ const prev={};
 function refresh(){
  L.forEach((ev,i)=>{const s=$(`.slot[data-i="${i}"]`);if(!s)return;const fut=ev.day>TODAY,a=att(ev),d=done(ev)&&!fut;
   s.classList.toggle('ok',d);s.classList.toggle('skip',!a&&!ev.x);$('.card',s).classList.toggle('skip',!a&&!ev.x);
-  $$('.pips i',s).forEach((p,j)=>p.classList.toggle('d',a&&val(ev,FL[j][0]).trim().length>=20));
+  $$('.pips i',s).forEach((p,j)=>p.classList.toggle('d',a&&(!!ev.a||val(ev,FL[j][0]).trim().length>=20)));
   $('.chip',s).textContent=ev.x?'Cierre':!a?'Por asistir':fut?'Pendiente':d?'Lista':'Por completar';
   const sb=$$('#sn button')[i];sb&&sb.classList.toggle('d',d);
   if(prev[ev.id]===false&&d)sfx('done',.4);prev[ev.id]=d});
