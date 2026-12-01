@@ -17,6 +17,7 @@ En este repositorio se encuentran las diferentes prácticas realizadas durante e
 | **02** | [Boceto de Arquitectura de Proyecto Integrador con Archify](https://jenniferbautistabarrios.github.io/Practicas-Integradora/Practica02/index.html) | 24 | **Finalizada ✅** |
 | **03** | [Boceto de Modelo Canvas con Archify](https://github.com/JenniferBautistaBarrios/Practicas-Integradora/tree/main/Practica03) | 10 | **Finalizada ✅** |
 | **06** | [Diagrama de Secuencia de Pantallas (Sketches) de Aplicación Móvil con 2 Roles de una Aplicación Elegida](https://github.com/JenniferBautistaBarrios/Practicas-Integradora/tree/main/Practica06) | 20 | **Finalizada ✅** |
+| **CongresoUTXJ26** | [Línea de Tiempo del Congreso NEXT 2026 con Archify](https://github.com/JenniferBautistaBarrios/Practicas-Integradora/tree/main/Practica06) | 20 | **Finalizada ✅** |
 
 ---
 
