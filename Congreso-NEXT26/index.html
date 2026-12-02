@@ -79,6 +79,10 @@ details[open] summary:after{content:" ▲"}details summary:after{content:" ▼"}
 .stp:before{content:"";position:absolute;left:12%;right:12%;top:21px;border-top:2px dashed rgba(255,122,184,.5)}
 .stp div{position:relative;counter-increment:s;padding-top:56px;font-size:14px;opacity:0;transform:translateY(26px);transition:.8s cubic-bezier(.16,1,.3,1)}
 .stp div:before{content:counter(s);position:absolute;left:50%;top:0;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:var(--g);display:grid;place-items:center;font:700 20px Fraunces,serif;box-shadow:0 0 24px rgba(255,79,163,.8)}
+.goal:before{content:"✦ Meta final ✦";display:block;margin-bottom:12px;font:500 11px "DM Mono";letter-spacing:.24em;text-transform:uppercase;color:var(--pk)}
+.stp div{margin-top:22px;padding:40px 18px 20px;background:var(--glass);border:1px solid rgba(255,122,184,.32);border-radius:26px;text-align:center;transition:.8s cubic-bezier(.16,1,.3,1)}
+.stp div:before{top:-22px}.stp:before{top:0;left:10%;right:10%}.stp h4{font:700 18px/1.2 Fraunces,serif;color:var(--go);margin:0 0 8px}
+@media(max-width:820px){.stp div{margin-top:0;padding:16px 16px 16px 66px;text-align:left}.stp div:before{left:14px;top:14px;transform:none}}
 footer{text-align:center;color:var(--mut);padding:60px 20px;font-size:13px}
 @media(max-width:820px){.dots{display:none}.bk{left:8px;top:8px}
  .st,.st.r{flex-direction:row;gap:14px;margin-bottom:56px}.st.l .nd,.st.r .nd{margin:0}.nd{width:62px;height:62px}.nd:before{inset:-5px}.nd .av{font-size:16px;border-width:3px}.cd{padding:18px}
@@ -132,10 +136,10 @@ for(const d in DL){
 $('#tl').insertAdjacentHTML('beforeend',h);$('#dots').innerHTML=dots;
 $('#stats').innerHTML=`<span><b>${n}</b> charlas</span><span><b>${nd}</b> días</span><span><b>${n*3}</b> aprendizajes</span>`;
 const T=['La IA está en todo','De la teoría a la práctica','Más allá del código'];
-$('#pil').innerHTML=A.conclusiones.map((p,i)=>`<div><i>0${i+1}</i><h3>${T[i]}</h3><p>${i==2?p.split(' Como futuro')[0]:p}</p></div>`).join('');
-$('#sig').textContent='Como futuro'+A.conclusiones[2].split('Como futuro')[1]+'”';
+$('#pil').innerHTML=A.conclusiones.map((p,i)=>`<div><i>0${i+1}</i><h3>${T[i]}</h3><p>${p}</p></div>`).join('');
+$('#sig').textContent=A.cierre+'”';
 $('#ints').innerHTML=A.intereses.map(([l,v])=>`<div class="bar"><div><span>${l}</span><b>${v}%</b></div><i><u data-w="${v}"></u></i></div>`).join('');
-$('#goal').textContent=A.meta.t;$('#road').innerHTML=A.meta.p.map(p=>`<div>${p}</div>`).join('');
+$('#goal').textContent=A.meta.t;$('#road').innerHTML=A.meta.p.map(([t,x])=>`<div><h4>${t}</h4>${x}</div>`).join('');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const u=e.target.querySelector('u');if(u)u.style.width=u.dataset.w+'%';io.unobserve(e.target)}}),{threshold:.1});
 $$('.st,.pil div,.stp div,.bar').forEach(el=>io.observe(el));
 const w=$('#tl'),sv=$('#sv'),b=$('#b'),f=$('#f');let y0=0,y1=1;

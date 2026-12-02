@@ -6,7 +6,7 @@ window.NEXT={
   "id": "230317",
   "group": "9°A",
   "career": "Ingeniería en Desarrollo de Software Multiplataforma · UTXJ",
-  "goal": "Para cuando termine el próximo cuatrimestre, quiero tener publicado en GitHub mi primer proyecto de Machine Learning hecho por mí con Python y Scikit-Learn: desde elegir el problema y conseguir los datos hasta entrenar, evaluar y documentar el modelo.",
+  "goal": "Antes de terminar mi último cuatrimestre, quiero publicar en GitHub mi primer proyecto de Machine Learning hecho de principio a fin por mí: elegir un problema real de mi entorno, conseguir los datos, entrenar y evaluar un modelo con Python y Scikit-Learn, y documentarlo para que cualquiera pueda entenderlo y reproducirlo.",
   "goalDate": "Próximo cuatrimestre"
  },
  "EVENTS": [
